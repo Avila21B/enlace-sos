@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tabSos"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <TextView
+            android:id="@+id/btnSos"
+            android:layout_width="190dp"
+            android:layout_height="190dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/sos_circle"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="SOS"
+            android:textColor="@android:color/white"
+            android:textSize="46sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Mantén presionado 2 segundos: avisa a todos con tu ubicación y batería. Suena una alarma en sus teléfonos."
+            android:textColor="@color/text_dim"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/sosLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/card"
+            android:padding="10dp"
+            android:textColor="@color/text"
+            android:textSize="13sp" />
+
+        <TextView
+            style="@style/TextAppearance.Material3.TitleSmall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Mensajes rápidos (con tu ubicación)"
+            android:textColor="@color/text" />
+
+        <LinearLayout
+            android:id="@+id/quickContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            style="@style/TextAppearance.Material3.TitleSmall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Herramientas"
+            android:textColor="@color/text" />
+
+        <LinearLayout
+            android:id="@+id/toolsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            style="@style/TextAppearance.Material3.TitleSmall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Mi ficha médica"
+            android:textColor="@color/text" />
+
+        <EditText
+            android:id="@+id/medInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/card"
+            android:gravity="top"
+            android:hint="Tipo de sangre, alergias, enfermedades, medicinas que tomas…"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences|textMultiLine"
+            android:minLines="3"
+            android:padding="10dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/text_dim" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMed"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Guardar y enviar mi ficha" />
+
+        <TextView
+            style="@style/TextAppearance.Material3.TitleSmall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Llamar (necesita señal de celular, no internet)"
+            android:textColor="@color/text" />
+
+        <LinearLayout
+            android:id="@+id/phonesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF0F1115</color>
+    <color name="surface">#FF1A1D24</color>
+    <color name="surface2">#FF252A33</color>
+    <color name="sos_red">#FFE53935</color>
+    <color name="sos_red_dark">#FF8E1C1A</color>
+    <color name="ok_green">#FF43A047</color>
+    <color name="warn_amber">#FFFFB300</color>
+    <color name="mine">#FF1E4E8C</color>
+    <color name="text">#FFF1F3F6</color>
+    <color name="text_dim">#FF9AA3AF</color>
+</resources>

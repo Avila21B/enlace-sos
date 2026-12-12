@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/menu_help" android:title="Cómo se usa" app:showAsAction="never" />
+    <item android:id="@+id/menu_name" android:title="Cambiar mi nombre" app:showAsAction="never" />
+    <item android:id="@+id/menu_visible" android:title="Hacerme visible" app:showAsAction="never" />
+    <item android:id="@+id/menu_clear" android:title="Borrar historial" app:showAsAction="never" />
+    <item android:id="@+id/menu_off" android:title="Apagar Enlace SOS" app:showAsAction="never" />
+</menu>
